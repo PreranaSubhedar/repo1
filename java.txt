@@ -1,0 +1,29 @@
+java program-----
+
+
+public class Person{
+private String name;
+private Date bdate;
+   public Person()
+   {
+   this.name=new String("");
+   this.bdate=new Date();
+   }
+   public Person(String name,Date date)
+   {
+   this.name=name;
+   this.bdate=date;
+   }
+   public Person(String name,int dd,int mm,int yy)
+   {
+   this.name=name;
+   this.bdate=new Date(dd,mm,yy);
+   }
+   public void display()
+   {
+	   System.out.println("name"+name);
+	   System.out.println("Date"+bsdate);
+	  // bdate.display();
+   
+   }
+}
